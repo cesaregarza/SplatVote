@@ -204,7 +204,7 @@ DEV_MODE=true
 
 ## Deployment
 
-See [SplatTopConfig/SPLATVOTE.md](https://github.com/cesaregarza/SplatTopConfig/blob/main/SPLATVOTE.md) for Kubernetes deployment.
+See [GarzAICluster/SPLATVOTE.md](https://github.com/cesaregarza/GarzAICluster/blob/main/SPLATVOTE.md) for Kubernetes deployment.
 
 ### Build Images
 ```bash
